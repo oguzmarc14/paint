@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="text_light">#FFFFFF</color>
+
+    <color name="c1">#FF6D6D</color>
+    <color name="c2">#6D9CFF</color>
+    <color name="c3">#6DFFB3</color>
+    <color name="c4">#FFF76D</color>
+    <color name="c5">#FFB3F6</color>
+    <color name="c6">#B3B3FF</color>
+</resources>
